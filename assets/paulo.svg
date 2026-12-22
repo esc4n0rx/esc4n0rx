@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360">
+<style>
+@keyframes blink{50%{opacity:.18}}
+@keyframes float{50%{transform:translateY(-5px)}}
+@keyframes pulse{50%{transform:scaleY(.32)}}
+@keyframes trail{to{stroke-dashoffset:-1200}}
+@keyframes drive{to{transform:translateY(20px)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="sky" cx=".76" cy=".69" r=".66"><stop stop-color="#bc438e"/><stop offset=".36" stop-color="#442479"/><stop offset=".75" stop-color="#14133e"/><stop offset="1" stop-color="#0a1026"/></radialGradient>
+<linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ffef9b"/><stop offset=".5" stop-color="#ff9077"/><stop offset="1" stop-color="#fa3cac"/></linearGradient>
+<clipPath id="disc"><circle cx="902" cy="169" r="112"/></clipPath>
+<clipPath id="floor"><path d="M0 276H1200V360H0Z"/></clipPath>
+</defs>
+<rect width="1200" height="360" fill="url(#sky)"/>
+<circle cx="862" cy="132" r="1.6" fill="#b2eaff" style="animation:blink 3s 0s infinite"/>
+<circle cx="1126" cy="142" r="1.6" fill="#b2eaff" style="animation:blink 4s -1s infinite"/>
+<circle cx="1070" cy="120" r="0.8" fill="#b2eaff" style="animation:blink 7s -4s infinite"/>
+<circle cx="693" cy="15" r="0.8" fill="#b2eaff" style="animation:blink 3s -6s infinite"/>
+<circle cx="1190" cy="40" r="1.6" fill="#b2eaff" style="animation:blink 6s -9s infinite"/>
+<circle cx="842" cy="123" r="1.6" fill="#b2eaff" style="animation:blink 8s -11s infinite"/>
+<circle cx="948" cy="17" r="1" fill="#b2eaff" style="animation:blink 6s -15s infinite"/>
+<circle cx="742" cy="105" r="0.8" fill="#b2eaff" style="animation:blink 7s -16s infinite"/>
+<circle cx="13" cy="97" r="1.6" fill="#b2eaff" style="animation:blink 7s -22s infinite"/>
+<circle cx="1166" cy="135" r="0.8" fill="#b2eaff" style="animation:blink 5s -26s infinite"/>
+<circle cx="705" cy="96" r="0.8" fill="#b2eaff" style="animation:blink 6s -27s infinite"/>
+<circle cx="148" cy="23" r="1.6" fill="#b2eaff" style="animation:blink 8s -29s infinite"/>
+<circle cx="1014" cy="125" r="0.8" fill="#b2eaff" style="animation:blink 3s -30s infinite"/>
+<circle cx="751" cy="56" r="1.6" fill="#b2eaff" style="animation:blink 6s -33s infinite"/>
+<circle cx="1120" cy="244" r="1" fill="#b2eaff" style="animation:blink 7s -34s infinite"/>
+<circle cx="439" cy="47" r="1" fill="#b2eaff" style="animation:blink 8s -35s infinite"/>
+<circle cx="17" cy="11" r="0.8" fill="#b2eaff" style="animation:blink 3s -36s infinite"/>
+<circle cx="1123" cy="153" r="1" fill="#b2eaff" style="animation:blink 5s -38s infinite"/>
+<circle cx="996" cy="174" r="0.8" fill="#b2eaff" style="animation:blink 6s -39s infinite"/>
+<circle cx="377" cy="243" r="1.6" fill="#b2eaff" style="animation:blink 8s -41s infinite"/>
+<circle cx="687" cy="163" r="1.6" fill="#b2eaff" style="animation:blink 3s -42s infinite"/>
+<circle cx="212" cy="6" r="1.6" fill="#b2eaff" style="animation:blink 4s -43s infinite"/>
+<circle cx="1074" cy="26" r="1" fill="#b2eaff" style="animation:blink 5s -44s infinite"/>
+<circle cx="830" cy="201" r="1.6" fill="#b2eaff" style="animation:blink 6s -45s infinite"/>
+<circle cx="944" cy="106" r="1.6" fill="#b2eaff" style="animation:blink 3s -48s infinite"/>
+<circle cx="639" cy="43" r="1.6" fill="#b2eaff" style="animation:blink 4s -49s infinite"/>
+<circle cx="837" cy="236" r="1.6" fill="#b2eaff" style="animation:blink 6s -51s infinite"/>
+<circle cx="801" cy="204" r="1.6" fill="#b2eaff" style="animation:blink 7s -52s infinite"/>
+<circle cx="926" cy="17" r="1.6" fill="#b2eaff" style="animation:blink 3s -54s infinite"/>
+<circle cx="693" cy="47" r="1" fill="#b2eaff" style="animation:blink 4s -55s infinite"/>
+<circle cx="1069" cy="217" r="1" fill="#b2eaff" style="animation:blink 6s -57s infinite"/>
+<circle cx="7" cy="48" r="1.6" fill="#b2eaff" style="animation:blink 4s -61s infinite"/>
+<circle cx="1150" cy="33" r="1" fill="#b2eaff" style="animation:blink 6s -63s infinite"/>
+<circle cx="945" cy="152" r="0.8" fill="#b2eaff" style="animation:blink 7s -64s infinite"/>
+<circle cx="689" cy="177" r="0.8" fill="#b2eaff" style="animation:blink 3s -66s infinite"/>
+<circle cx="784" cy="100" r="1" fill="#b2eaff" style="animation:blink 4s -67s infinite"/>
+<circle cx="239" cy="9" r="1.6" fill="#b2eaff" style="animation:blink 5s -68s infinite"/>
+<circle cx="722" cy="76" r="1" fill="#b2eaff" style="animation:blink 6s -69s infinite"/>
+<circle cx="1044" cy="140" r="0.8" fill="#b2eaff" style="animation:blink 7s -70s infinite"/>
+<circle cx="749" cy="138" r="1.6" fill="#b2eaff" style="animation:blink 8s -71s infinite"/>
+<circle cx="14" cy="87" r="0.8" fill="#b2eaff" style="animation:blink 8s -77s infinite"/>
+<circle cx="866" cy="223" r="1" fill="#b2eaff" style="animation:blink 4s -79s infinite"/>
+<circle cx="894" cy="118" r="1" fill="#b2eaff" style="animation:blink 5s -80s infinite"/>
+<circle cx="900" cy="192" r="1" fill="#b2eaff" style="animation:blink 7s -82s infinite"/>
+<circle cx="520" cy="25" r="0.8" fill="#b2eaff" style="animation:blink 8s -83s infinite"/>
+<circle cx="548" cy="21" r="0.8" fill="#b2eaff" style="animation:blink 3s -84s infinite"/>
+<circle cx="967" cy="170" r="1" fill="#b2eaff" style="animation:blink 5s -86s infinite"/>
+<circle cx="946" cy="226" r="1" fill="#b2eaff" style="animation:blink 6s -87s infinite"/>
+<circle cx="997" cy="95" r="0.8" fill="#b2eaff" style="animation:blink 8s -89s infinite"/>
+<path d="M790 0L605 117M1200 16L1015 133" stroke="#85fff8" stroke-width="2" stroke-dasharray="42 1158" style="animation:trail 9s linear infinite"/>
+<g clip-path="url(#disc)"><path fill="url(#sun)" d="M780 56h240v90H780z M780 149h240v15H780z M780 168h240v14H780z M780 187h240v13H780z M780 206h240v12H780z M780 225h240v10H780z M780 244h240v8H780z M780 263h240v6H780z"/></g>
+<path d="M0 370H0V240H8V235H16V240H24V235H32V235H40V235H48V235H56V235H64V235H72V240H80V235H88V240H96V235H104V240H112V240H120V240H128V240H136V240H144V240H152V240H160V240H168V240H176V240H184V240H192V235H200V235H208V235H216V235H224V235H232V235H240V235H248V235H256V235H264V240H272V240H280V235H288V240H296V240H304V240H312V240H320V240H328V240H336V240H344V240H352V240H360V240H368V240H376V235H384V235H392V235H400V235H408V235H416V235H424V235H432V235H440V235H448V240H456V240H464V240H472V240H480V240H488V240H496V240H504V240H512V240H520V240H528V240H536V235H544V240H552V240H560V235H568V235H576V235H584V235H592V205H600V200H608V200H616V200H624V190H632V195H640V200H648V190H656V190H664V185H672V185H680V180H688V180H696V170H704V160H712V160H720V145H728V145H736V135H744V135H752V140H760V140H768V150H776V145H784V160H792V170H800V170H808V175H816V190H824V195H832V210H840V220H848V215H856V225H864V230H872V230H880V235H888V245H896V235H904V240H912V235H920V230H928V220H936V220H944V210H952V205H960V190H968V185H976V185H984V190H992V180H1000V180H1008V170H1016V170H1024V170H1032V170H1040V165H1048V165H1056V155H1064V150H1072V140H1080V135H1088V115H1096V110H1104V100H1112V95H1120V95H1128V105H1136V105H1144V115H1152V120H1160V125H1168V140H1176V150H1184V155H1192V170H1200V165V370Z" fill="#442275" stroke="#be63ef" stroke-width="1.4"/>
+<path d="M0 370H0V255H8V255H16V255H24V255H32V255H40V255H48V255H56V260H64V260H72V260H80V260H88V260H96V260H104V260H112V260H120V260H128V260H136V260H144V260H152V260H160V260H168V255H176V255H184V255H192V255H200V255H208V255H216V255H224V255H232V255H240V255H248V255H256V260H264V260H272V260H280V260H288V260H296V260H304V260H312V260H320V260H328V260H336V260H344V255H352V255H360V255H368V255H376V255H384V255H392V255H400V255H408V260H416V255H424V260H432V260H440V260H448V260H456V260H464V260H472V260H480V260H488V260H496V260H504V260H512V260H520V260H528V255H536V255H544V255H552V255H560V255H568V255H576V250H584V250H592V220H600V215H608V215H616V215H624V210H632V205H640V205H648V200H656V190H664V185H672V185H680V185H688V165H696V170H704V160H712V155H720V155H728V165H736V175H744V165H752V180H760V180H768V190H776V205H784V205H792V220H800V220H808V235H816V240H824V245H832V245H840V260H848V260H856V260H864V265H872V250H880V250H888V250H896V250H904V245H912V245H920V245H928V235H936V240H944V235H952V245H960V235H968V240H976V230H984V230H992V225H1000V230H1008V220H1016V220H1024V210H1032V200H1040V200H1048V190H1056V185H1064V180H1072V170H1080V150H1088V150H1096V140H1104V130H1112V135H1120V125H1128V115H1136V115H1144V130H1152V135H1160V135H1168V150H1176V160H1184V170H1192V175H1200V175V370Z" fill="#211949" stroke="#805bfc" stroke-width="1.4"/>
+<path d="M0 370H0V270H8V270H16V270H24V275H32V275H40V270H48V275H56V275H64V275H72V275H80V275H88V275H96V275H104V275H112V275H120V270H128V270H136V275H144V270H152V270H160V270H168V270H176V270H184V270H192V270H200V275H208V270H216V275H224V270H232V275H240V275H248V275H256V275H264V275H272V275H280V275H288V275H296V275H304V275H312V275H320V270H328V270H336V270H344V270H352V270H360V270H368V270H376V270H384V270H392V275H400V275H408V275H416V275H424V275H432V275H440V275H448V275H456V275H464V275H472V275H480V275H488V270H496V275H504V270H512V270H520V270H528V270H536V270H544V265H552V265H560V265H568V265H576V265H584V265H592V220H600V225H608V220H616V220H624V210H632V200H640V205H648V190H656V185H664V175H672V175H680V175H688V170H696V185H704V185H712V185H720V195H728V190H736V205H744V215H752V215H760V225H768V240H776V250H784V250H792V255H800V265H808V275H816V270H824V275H832V280H840V275H848V270H856V265H864V260H872V255H880V255H888V255H896V250H904V260H912V250H920V255H928V265H936V265H944V270H952V275H960V265H968V275H976V285H984V270H992V270H1000V255H1008V255H1016V250H1024V245H1032V220H1040V220H1048V215H1056V200H1064V200H1072V180H1080V175H1088V180H1096V175H1104V170H1112V170H1120V165H1128V160H1136V155H1144V155H1152V155H1160V150H1168V155H1176V165H1184V165H1192V165H1200V175V370Z" fill="#0c102d" stroke="#5e68dc" stroke-width="1.4"/><g clip-path="url(#floor)" stroke="#7651e1"><rect y="276" width="1200" height="84" fill="#0d0e2b"/><path opacity=".7" d="M-45 276L-1773 360M-10 276L-1674 360M25 276L-1575 360M60 276L-1476 360M95 276L-1377 360M130 276L-1278 360M165 276L-1179 360M200 276L-1080 360M235 276L-981 360M270 276L-882 360M305 276L-783 360M340 276L-684 360M375 276L-585 360M410 276L-486 360M445 276L-387 360M480 276L-288 360M515 276L-189 360M550 276L-90 360M585 276L9 360M620 276L108 360M655 276L207 360M690 276L306 360M725 276L405 360M760 276L504 360M795 276L603 360M830 276L702 360M865 276L801 360M900 276L900 360M935 276L999 360M970 276L1098 360M1005 276L1197 360M1040 276L1296 360M1075 276L1395 360M1110 276L1494 360M1145 276L1593 360M1180 276L1692 360M1215 276L1791 360M1250 276L1890 360"/><path opacity=".65" style="animation:drive 2.8s linear infinite" d="M0 256H1200M0 276H1200M0 296H1200M0 316H1200M0 336H1200M0 356H1200"/></g>
+<path d="M0 276H1200" stroke="#ba84ff" stroke-width="2"/>
+<g font-family="monospace" fill="#6df7ed" font-size="25">
+<text x="68" y="86" letter-spacing="3">$ esc4n0rx</text>
+<rect x="250" y="65" width="14" height="25" style="animation:blink 1.4s steps(2) infinite"/>
+<text x="62" y="175" font-family="Arial, sans-serif" font-size="84" font-weight="bold" letter-spacing="-3" fill="#fff">Paulo Oliveira</text>
+<text x="68" y="218" font-size="28" fill="#dfdcff">Desenvolvedor Full Stack</text>
+</g>
+</svg>

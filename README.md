@@ -1,76 +1,62 @@
-<div align="center">
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Inter&size=35&weight=800&color=58A6FF&center=true&vCenter=true&width=500&lines=Paulo+Oliveira;Desenvolvedor+Full+Stack" alt="Typing SVG"></a>
-</div>
+<img src="./assets/paulo.svg" width="100%" alt="Paulo Oliveira (@esc4n0rx) — Desenvolvedor Full Stack">
 
-<div align="center">
-<a href="https://www.linkedin.com/in/ppaulocunha/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-<a href="mailto:contato.paulooliver9@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
-<a href="https://wa.me/+5521959328916" target="_blank"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"></a>
-</div>
-
-<img align="right" alt="Coding GIF" width="45%" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
-
-👨‍💻 Sobre Mim
-Olá, sou Paulo! Um desenvolvedor Full Stack de 25 anos, focado em construir soluções digitais robustas e eficientes. Minha paixão é usar tecnologia para resolver problemas complexos, sempre com foco em código limpo e nas melhores práticas de mercado.
-
-🚀 Desenvolvendo aplicações completas com Python (Django) no back-end e React no front-end.
-
-☁️ Experiência em infraestrutura, redes e servidores, com conhecimento em Docker e Linux.
-
-🧩 Entusiasta de arquitetura de software e soluções escaláveis.
-
-📚 Em constante aprendizado, explorando novas tecnologias para aprimorar minhas habilidades.
-
-🛠️ Minha Stack Tecnológica
-<div align="center">
-<p><strong>Linguagens e Banco de Dados</strong></p>
-<p>
-<a href="#"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"></a>
-<a href="#"><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"></a>
-<a href="#"><img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"></a>
-<a href="#"><img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"></a>
-<a href="#"><img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"></a>
-<a href="#"><img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"></a>
+<p align="center">
+  <a href="https://www.linkedin.com/in/ppaulocunha/"><img src="https://img.shields.io/badge/LinkedIn-292352?style=for-the-badge&amp;labelColor=292352" alt="LinkedIn"></a>
+  <a href="mailto:contato.paulooliver9@gmail.com"><img src="https://img.shields.io/badge/E--mail-69336B?style=for-the-badge&amp;logo=gmail&amp;logoColor=ffffff" alt="E-mail"></a>
+  <a href="https://wa.me/5521959328916"><img src="https://img.shields.io/badge/WhatsApp-12565B?style=for-the-badge&amp;logo=whatsapp&amp;logoColor=ffffff" alt="WhatsApp"></a>
 </p>
 
-<p><strong>Frameworks e Bibliotecas</strong></p>
-<p>
-<a href="#"><img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"></a>
-<a href="#"><img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"></a>
-<a href="#"><img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django"></a>
+## Oi, eu sou o Paulo 👋
+
+Gosto de criar ferramentas que eu mesmo usaria. Já quis navegar sem tirar as mãos do teclado, jogar no PC usando o celular como controle e escrever música em uma linguagem que lembra COBOL. Essas ideias viraram os três projetos abaixo.
+
+No dia a dia, desenvolvo aplicações web com **Python, Django e React** e cuido da infraestrutura com **Linux e Docker**. Nos meus projetos pessoais, exploro Rust, interfaces para desktop e áudio em tempo real.
+
+## Projetos em destaque
+
+<table>
+  <tr>
+    <td align="center" width="92"><a href="https://github.com/esc4n0rx/kite"><img src="./assets/kite.svg" width="68" alt="Kite"></a></td>
+    <td>
+      <strong><a href="https://github.com/esc4n0rx/kite">Kite ↗</a></strong><br>
+      Um navegador minimalista com atalhos e uma paleta de comandos. A cada recurso novo, avalio quanto ele custa em memória, CPU e tamanho do aplicativo.<br>
+      <sub><code>Rust</code> <code>Tauri 2</code></sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="92"><a href="https://github.com/esc4n0rx/VynPad"><img src="./assets/vynpad.svg" width="68" alt="VynPad"></a></td>
+    <td>
+      <strong><a href="https://github.com/esc4n0rx/VynPad">VynPad ↗</a></strong><br>
+      Transforma até quatro celulares Android em controles de Xbox 360 para o PC. Os comandos chegam pela rede local e o Windows apresenta cada celular ao jogo como um controle XInput.<br>
+      <sub><code>Rust</code> <code>Kotlin</code> <code>Compose Multiplatform</code></sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="92"><a href="https://github.com/esc4n0rx/Sythm"><img src="./assets/sythm.svg" width="68" alt="Sythm"></a></td>
+    <td>
+      <strong><a href="https://github.com/esc4n0rx/Sythm">Sythm ↗</a></strong><br>
+      Uma linguagem musical inspirada em COBOL, com editor no navegador. Dá para programar uma batida e ajustar filtros, volume e reverb enquanto ela toca.<br>
+      <sub><code>TypeScript</code> <code>React</code> <code>Fastify</code> <code>Web Audio API</code></sub>
+    </td>
+  </tr>
+</table>
+
+[Ver todos os repositórios →](https://github.com/esc4n0rx?tab=repositories)
+
+## Tecnologias que uso
+
+| Área | Tecnologias |
+| --- | --- |
+| Interfaces web | `React` `TypeScript` `JavaScript` `HTML5` `CSS3` |
+| Back-end e APIs | `Python` `Django` `Node.js` `Fastify` |
+| Desktop e Android | `Rust` `Tauri` `Kotlin` `Compose Multiplatform` |
+| Bancos de dados | `PostgreSQL` `MySQL` |
+| Infraestrutura e ferramentas | `Linux` `Docker` `Git` `VS Code` |
+
+## Atividade no GitHub
+
+<img width="100%" src="https://raw.githubusercontent.com/esc4n0rx/esc4n0rx/output/github-contribution-grid-snake.svg" alt="Cobrinha percorrendo meu calendário de contribuições no GitHub">
+
+<p align="center">
+  Quer trocar uma ideia sobre algum projeto? <a href="mailto:contato.paulooliver9@gmail.com"><strong>Me manda um e-mail ↗</strong></a>
 </p>
-
-<p><strong>Ferramentas e DevOps</strong></p>
-<p>
-<a href="#"><img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"></a>
-<a href="#"><img src="https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"></a>
-<a href="#"><img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"></a>
-<a href="#"><img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code"></a>
-</p>
-</div>
-
-🔥 Meus Projetos em Destaque
-<div align="center">
-<a href="https://github.com/esc4n0rx/PedeAi-backend">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=esc4n0rx&repo=PedeAi-backend&theme=tokyonight" alt="PedeAi-backend">
-</a>
-<a href="https://github.com/esc4n0rx/DinDin-AI">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=esc4n0rx&repo=DinDin-AI&theme=tokyonight" alt="DinDin-AI">
-</a>
-</div>
-
-📊 Minhas Estatísticas no GitHub
-<div align="center">
-<a href="https://github.com/esc4n0rx">
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=esc4n0rx&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="Estatísticas do GitHub">
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=esc4n0rx&layout=compact&langs_count=7&theme=tokyonight" alt="Linguagens Mais Usadas">
-</a>
-</div>
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/esc4n0rx/esc4n0rx/output/github-contribution-grid-snake.svg" alt="Snake animation">
-</div>
-
-<div align="center">
-<p><sub>Feito com ❤️ por Paulo Oliveira</sub></p>
-</div>

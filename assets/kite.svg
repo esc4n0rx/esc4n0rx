@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96">
+<style>
+@keyframes blink{50%{opacity:.18}}
+@keyframes float{50%{transform:translateY(-5px)}}
+@keyframes pulse{50%{transform:scaleY(.32)}}
+@keyframes trail{to{stroke-dashoffset:-1200}}
+@keyframes drive{to{transform:translateY(20px)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect width="96" height="96" rx="21" fill="#111431"/><g style="animation:float 3s ease-in-out infinite"><path d="M45 60Q20 60 30 72T15 82" fill="none" stroke="#75e7ff" stroke-width="3"/><path d="M72 17L25 30L45 64L76 47Z" fill="#678aff"/><path d="M72 17L25 30L50 39Z" fill="#aafaff"/><path d="M72 17L50 39L76 47Z" fill="#32d6ff"/><path d="M45 64L50 39L76 47Z" fill="#ac87ff"/></g>
+</svg>
