@@ -7,5 +7,5 @@
 @keyframes drive{to{transform:translateY(20px)}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
-<rect width="96" height="96" rx="21" fill="#111431"/><g style="animation:float 3s ease-in-out infinite"><path d="M45 60Q20 60 30 72T15 82" fill="none" stroke="#75e7ff" stroke-width="3"/><path d="M72 17L25 30L45 64L76 47Z" fill="#678aff"/><path d="M72 17L25 30L50 39Z" fill="#aafaff"/><path d="M72 17L50 39L76 47Z" fill="#32d6ff"/><path d="M45 64L50 39L76 47Z" fill="#ac87ff"/></g>
+<rect width="96" height="96" rx="21" fill="#F6F3EA"/><g style="animation:float 3s ease-in-out infinite"><path d="M45 60Q20 60 30 72T15 82" fill="none" stroke="#292923" stroke-width="3"/><path d="M72 17L25 30L45 64L76 47Z" fill="#292923"/><path d="M72 17L25 30L50 39Z" fill="#aeaca3"/><path d="M72 17L50 39L76 47Z" fill="#77766d"/><path d="M45 64L50 39L76 47Z" fill="#51514b"/></g>
 </svg>
