@@ -18,6 +18,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      # Precisa vir antes da cobrinha: a action dela roda em Docker e criaria "dist" como root
+      - name: Gerar card de linguagens
+        run: python3 scripts/linguagens.py "$GITHUB_REPOSITORY_OWNER" dist/linguagens.svg
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
       - name: Gerar cobrinha de contribuições
         uses: Platane/snk@v3
         with:
@@ -25,11 +31,6 @@ jobs:
           outputs: |
             dist/github-contribution-grid-snake.svg?color_snake=#FF5A36&color_dots=#E9EBEF,#C5E4F8,#8ECBF2,#3F8FC4,#14203A
             dist/github-contribution-grid-snake-dark.svg?color_snake=#FF5A36&color_dots=#1B2230,#27496B,#3F7FAF,#8ECBF2,#DDF1FD
-
-      - name: Gerar card de linguagens
-        run: python3 scripts/linguagens.py "$GITHUB_REPOSITORY_OWNER" dist/linguagens.svg
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       # Publica tudo no branch "output", de onde o README lê as imagens
       - name: Publicar imagens
