@@ -1,7 +1,9 @@
-<img src="./assets/paulo.svg" width="100%" alt="Paulo Oliveira (@esc4n0rx) — Desenvolvedor Full Stack">
+<img src="./assets/banner.svg" width="100%" alt="Paulo Oliveira, Desenvolvedor Full Stack. Uma pipa cuja linha vira onda sonora e termina em um controle de videogame.">
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/ppaulocunha/">LinkedIn</a>　·　<a href="mailto:contato.paulooliver9@gmail.com">E-mail</a>　·　<a href="https://wa.me/5521959328916">WhatsApp</a>
+  <a href="https://www.linkedin.com/in/ppaulocunha/"><img src="./assets/btn-linkedin.svg" height="36" alt="LinkedIn"></a>
+  <a href="mailto:contato.paulooliver9@gmail.com"><img src="./assets/btn-email.svg" height="36" alt="E-mail"></a>
+  <a href="https://wa.me/5521959328916"><img src="./assets/btn-whatsapp.svg" height="36" alt="WhatsApp"></a>
 </p>
 
 Sou o Paulo. Trabalho com **Python, Django e React** e cuido da infraestrutura das minhas aplicações com **Linux e Docker**.
@@ -10,45 +12,44 @@ Gosto de criar ferramentas que eu mesmo usaria. Foi assim que comecei a desenvol
 
 ## Projetos
 
-<a href="https://github.com/esc4n0rx/kite"><img align="left" width="58" src="./assets/kite.svg" alt="Kite"></a>
-**[Kite](https://github.com/esc4n0rx/kite)** · *Rust e Tauri*  
-Um navegador minimalista com paleta de comandos e atalhos de teclado. Cada novo recurso passa por uma avaliação de consumo de memória e CPU.
+<a href="https://github.com/esc4n0rx/kite"><img src="./assets/kite-card.svg" width="100%" alt="Kite: um navegador para usar pelo teclado"></a>
 
-<br clear="left">
+**[Kite](https://github.com/esc4n0rx/kite)** é um navegador minimalista em que abas, favoritos, histórico e configurações ficam a um `Ctrl+K` de distância. Cada novo recurso passa por uma avaliação de consumo de memória e CPU.
 
-<a href="https://github.com/esc4n0rx/VynPad"><img align="left" width="58" src="./assets/vynpad.svg" alt="VynPad"></a>
-**[VynPad](https://github.com/esc4n0rx/VynPad)** · *Rust e Kotlin*  
-Até quatro celulares Android viram controles de Xbox 360 para o PC. Os comandos viajam pela rede local e chegam aos jogos pelo XInput.
+`Rust` `Tauri` `Svelte`
 
-<br clear="left">
+<br>
 
-<a href="https://github.com/esc4n0rx/Sythm"><img align="left" width="58" src="./assets/sythm.svg" alt="Sythm"></a>
-**[Sythm](https://github.com/esc4n0rx/Sythm)** · *TypeScript e Web Audio API*  
-Uma linguagem musical inspirada em COBOL. No editor web, você escreve uma batida e ajusta filtros, volume e reverb enquanto ela toca.
+<a href="https://github.com/esc4n0rx/VynPad"><img src="./assets/vynpad-card.svg" width="100%" alt="VynPad: o celular vira controle de Xbox 360 no PC"></a>
 
-<br clear="left">
+**[VynPad](https://github.com/esc4n0rx/VynPad)** transforma até quatro celulares Android em controles para o PC. Os comandos viajam cifrados pela rede local e chegam aos jogos pelo XInput, com vibração, giroscópio e volante por inclinação.
 
-[Todos os repositórios ↗](https://github.com/esc4n0rx?tab=repositories)
+`Rust` `Tauri` `Kotlin`
+
+<br>
+
+<a href="https://github.com/esc4n0rx/Sythm"><img src="./assets/sythm-card.svg" width="100%" alt="Sythm: uma linguagem para compor música"></a>
+
+**[Sythm](https://github.com/esc4n0rx/Sythm)** é uma linguagem musical inspirada em COBOL. No editor web, você escreve uma batida, ajusta filtros, volume e reverb enquanto ela toca e exporta o resultado em WAV.
+
+`TypeScript` `React` `Fastify` `Web Audio API`
+
+<br>
+
+[Ver todos os repositórios](https://github.com/esc4n0rx?tab=repositories)
 
 ## Tecnologias
 
-<p align="center">
-  <img width="390" src="./assets/web.svg" alt="Interfaces web — React, TypeScript, JavaScript, HTML5 e CSS">
-  <img width="390" src="./assets/apps.svg" alt="Desktop e Android — Rust, Tauri, Kotlin, Android e Compose Multiplatform">
-  <img width="390" src="./assets/server.svg" alt="Back-end e dados — Python, Django, Node.js, Fastify e PostgreSQL">
-  <img width="390" src="./assets/tools.svg" alt="Banco de dados e ferramentas — MySQL, Linux, Docker, Git e VS Code">
-</p>
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/stack-mobile.svg">
+  <img src="./assets/stack.svg" width="100%" alt="Interfaces: React, TypeScript, JavaScript, HTML5 e CSS. Desktop e Android: Rust, Tauri, Kotlin, Android e Compose. Back-end: Python, Django, Node.js e Fastify. Dados e ferramentas: PostgreSQL, MySQL, Linux, Docker, Git e VS Code.">
+</picture>
 
-## Estatísticas do GitHub
+## No GitHub
 
-<p align="center">
-  <a href="https://github.com/esc4n0rx?tab=overview"><img width="390" align="top" src="https://github-readme-stats.vercel.app/api?username=esc4n0rx&amp;locale=pt-br&amp;include_all_commits=true&amp;show_icons=true&amp;hide_rank=true&amp;card_width=410&amp;bg_color=F6F3EA&amp;title_color=292923&amp;text_color=42423C&amp;icon_color=68675E&amp;hide_border=true&amp;border_radius=0" alt="Estatísticas de Paulo Oliveira no GitHub"></a>
-  <a href="https://github.com/esc4n0rx?tab=repositories"><img width="390" align="top" src="https://github-readme-stats.vercel.app/api/top-langs/?username=esc4n0rx&amp;locale=pt-br&amp;layout=compact&amp;langs_count=8&amp;card_width=410&amp;bg_color=F6F3EA&amp;title_color=292923&amp;text_color=42423C&amp;hide_border=true&amp;border_radius=0" alt="Linguagens mais usadas nos meus repositórios públicos"></a>
-</p>
+<img src="https://raw.githubusercontent.com/esc4n0rx/esc4n0rx/output/linguagens.svg" width="100%" alt="Linguagens mais usadas nos meus repositórios públicos">
 
-<details>
-<summary>Ver calendário animado de contribuições</summary>
-
-<img width="100%" src="https://raw.githubusercontent.com/esc4n0rx/esc4n0rx/output/github-contribution-grid-snake.svg" alt="Cobrinha percorrendo meu calendário de contribuições">
-
-</details>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/esc4n0rx/esc4n0rx/output/github-contribution-grid-snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/esc4n0rx/esc4n0rx/output/github-contribution-grid-snake.svg" width="100%" alt="Cobrinha percorrendo meu calendário de contribuições">
+</picture>
