@@ -1,21 +1,13 @@
-# Nome do Workflow
-name: Generate Snake Animation
+name: Atualizar imagens do perfil
 
-# Controles de quando a action será executada
 on:
-  # Executa automaticamente a cada 12 horas
   schedule:
     - cron: "0 */12 * * *"
-
-  # Permite que você execute este workflow manualmente na aba Actions
   workflow_dispatch:
-
-  # Também executa quando há um push para a branch principal
   push:
     branches:
-      - main # ou master, dependendo do nome da sua branch principal
+      - main
 
-# Permissões para a Action poder escrever no repositório
 permissions:
   contents: write
 
@@ -24,27 +16,26 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      # Action que gera a animação de cobra
-      - name: Generate Snake
+      - uses: actions/checkout@v4
+
+      - name: Gerar cobrinha de contribuições
         uses: Platane/snk@v3
         with:
-          # O seu nome de usuário do GitHub
           github_user_name: ${{ github.repository_owner }}
-
-          # Lista de saídas desejadas
-          # A animação será gerada em formato svg e gif
           outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
-            dist/ocean.gif?color_snake=orange&color_dots=#bfd6f6,#8dbdff,#64a1f4,#4b91f1,#3c7dd9
+            dist/github-contribution-grid-snake.svg?color_snake=#FF5A36&color_dots=#E9EBEF,#C5E4F8,#8ECBF2,#3F8FC4,#14203A
+            dist/github-contribution-grid-snake-dark.svg?color_snake=#FF5A36&color_dots=#1B2230,#27496B,#3F7FAF,#8ECBF2,#DDF1FD
 
-      # Action para publicar os arquivos gerados no repositório
-      - name: Push to repo
+      - name: Gerar card de linguagens
+        run: python3 scripts/linguagens.py "$GITHUB_REPOSITORY_OWNER" dist/linguagens.svg
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      # Publica tudo no branch "output", de onde o README lê as imagens
+      - name: Publicar imagens
         uses: crazy-max/ghaction-github-pages@v4
         with:
-          # A pasta que contém os arquivos gerados
           target_branch: output
           build_dir: dist
         env:
-          # Token de acesso para permitir que a action faça push para o seu repositório
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
